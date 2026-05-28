@@ -1,0 +1,9 @@
+ ¿Por qué es importante que las comunidades o iniciativas ciudadanas puedan construir herramientas tecnológicas propias 
+ utilizando tecnologías abiertas como Node.js?
+Es importante que tenga ascenso a sus propias herramientas tecnológicas ya que eso les garantiza seguridad y transparencia,
+ya que a través de esos sistemas se puede verificar la información, por lo tanto, eso les permite estar más conecta con
+la comunidad y les facilita recibir y brindar información segura, confiable, dar seguimiento continuo a la información y, 
+Además, eso les permite ser autónomos. Una comunidad informada y que informe con transparencia es lo que estamos buscando, 
+es bonito que la comunidad se prepare para saber recibir y compartir información verídica, que no solo se queden con los que
+las redes y los noticieros comparten. Que también sean ellos mismos buscando la verdad y la transparencia
+
